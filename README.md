@@ -1,7 +1,7 @@
 # Marine Oil Spill Detection from Satellite SAR Imagery
 
 Production-grade semantic segmentation pipeline for detecting marine oil spills in **PALSAR** and **Sentinel-1** Synthetic Aperture Radar (SAR) imagery, built with PyTorch, `segmentation-models-pytorch`, Albumentations, and Streamlit.
-
+ 
 ---
 
 ## Key Features
