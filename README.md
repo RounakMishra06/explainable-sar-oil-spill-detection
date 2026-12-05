@@ -3,7 +3,7 @@
 Production-grade semantic segmentation pipeline for detecting marine oil spills in **PALSAR** and **Sentinel-1** Synthetic Aperture Radar (SAR) imagery, built with PyTorch, `segmentation-models-pytorch`, Albumentations, and Streamlit.
  
 --- 
-
+ 
 ## Key Features
 - **Verified SAR Data Pipeline:** Handles both single-channel (`L`) and 3-channel (`RGB`) PNG masks, thresholds anti-aliased boundary masks to clean binary `{0.0, 1.0}` targets, and preserves deterministic stratified `train` / `val` / `test` splits (`seed=42`) without train-to-eval leakage.
 - **RTX 3050 (4 GB VRAM) Optimized Training:** Pretrained **ResNet34-UNet** with `torch.amp.autocast('cuda')` mixed precision, `GradScaler`, gradient accumulation (`16 x 2 = 32` effective batch), Cosine Annealing LR schedule, and early stopping.
